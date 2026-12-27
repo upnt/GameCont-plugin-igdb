@@ -1,0 +1,10 @@
+{
+  "id": "igdb",
+  "name": "IGDB",
+  "version": "1.0.0",
+  "category": "metadata",
+  "description": "IGDB からジャンルやプレイ人数などのタグと画像を取得します。Twitch の開発者登録が必要です。",
+  "author": "upnt",
+  "apiVersion": 1,
+  "assembly": "GameCont.Plugin.Igdb.dll"
+}
